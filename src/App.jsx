@@ -2,6 +2,7 @@ import React, { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import Infolista from "./infolista";
 import Linkkilista from "./Linkkilista";
+import Kayttajakortti from "./Kayttajakortti";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -38,6 +39,8 @@ function App() {
       <Infolista taulukko={tiedot} />
 
       <Linkkilista lista={linkit} />
+
+      <Kayttajakortti nimi="Ville" lista={["React", "JavaScript", "CSS"]} />
     </div>
   );
 }
