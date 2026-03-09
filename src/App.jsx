@@ -1,6 +1,7 @@
 import React, { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import Infolista from "./infolista";
+import Linkkilista from "./Linkkilista";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -18,6 +19,11 @@ function App() {
 
   const tiedot = ["React", "JavaScript", "CSS"];
 
+  const linkit = [
+    { id: 1, nimi: "Google", url: "https://google.com" },
+    { id: 2, nimi: "React", url: "https://react.dev" },
+  ];
+
   return (
     <div>
       <h1>Hello World</h1>
@@ -30,6 +36,8 @@ function App() {
       </p>
 
       <Infolista taulukko={tiedot} />
+
+      <Linkkilista lista={linkit} />
     </div>
   );
 }
